@@ -1,0 +1,7 @@
+numpy>=1.24
+opencv-python
+matplotlib
+scipy
+scikit-image
+pillow
+pillow-heif
